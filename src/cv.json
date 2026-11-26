@@ -34,6 +34,22 @@
   },
   "work": [
     {
+      "name": "Universidad Nacional de Jujuy - Facultad de Ingeniería",
+      "position": "Jefe de Trabajos Prácticos (JTP) - Sistemas Operativos II (Ingeniería en Informática)",
+      "url": "https://www.fi.unju.edu.ar/",
+      "startDate": "2026-08-01",
+      "endDate": null,
+      "summary": "JTP de la asignatura \"Sistemas Operativos II\" (Plan 2022) de la carrera de Ingeniería en Informática. Dictado de clases prácticas sobre administración avanzada de procesos e interbloqueos, gestión de memoria y paginación, subsistemas de E/S y sistemas de archivos (incluyendo NFS), seguridad en sistemas operativos GNU/Linux (permisos, firewalls, criptografía), arquitecturas de sistemas distribuidos, sistemas de archivos distribuidos y coordinación distribuida (exclusión mutua, algoritmos de elección, control de concurrencia). Trabajo práctico con entornos Linux vía SSH y WSL."
+    },
+    {
+      "name": "Universidad Nacional de Jujuy - Facultad de Ingeniería",
+      "position": "Jefe de Trabajos Prácticos (JTP) - Teoría de los Sistemas Operativos (Ingeniería en Informática)",
+      "url": "https://www.fi.unju.edu.ar/",
+      "startDate": "2026-08-01",
+      "endDate": null,
+      "summary": "JTP de la asignatura \"Teoría de los Sistemas Operativos\" de la carrera de Ingeniería en Informática. Dictado de clases prácticas sobre evolución de paradigmas de SO (batch, multiprogramación, tiempo compartido, tiempo real, cliente-servidor), estructuras de computación y protección por hardware, gestión de procesos e IPC, algoritmos de planificación de CPU (FCFS, SJF, Round Robin, colas multinivel), sincronización de procesos (semáforos, monitores, problemas clásicos), manejo de deadlocks (Algoritmo del Banquero), gestión de memoria (paginación, segmentación, memoria virtual, algoritmos de reemplazo), diseño de sistemas de archivos y arquitectura del subsistema de E/S."
+    },
+    {
       "name": "Universidad Católica de Santiago del Estero",
       "position": "Disertante y Profesor - Taller: Desarrollo Ágil con IA (Scrum + Herramientas Inteligentes)",
       "url": "https://www.ucse.edu.ar/",
@@ -55,7 +71,7 @@
       "url": "https://www.ucse.edu.ar/",
       "startDate": "2025-01-04",
       "endDate": null,
-      "summary": "Docente de la asignatura \"Algoritmos y Programación\" (1.er año) de la carrera de Ingeniería en Informática (Plan 2022), enfocada en fundamentos de programación, resolución de problemas algorítmicos y pensamiento computacional."
+      "summary": "Lecturer of \"Algorithms & Programming\" (1st year, Computer Engineering — Plan 2022) at UCSE-DASS. Teaching programming fundamentals, algorithmic problem-solving, computational thinking, and structured programming using modern tools and gamification strategies (Aula Gamificada platform with student rankings and interactive quizzes)."
     },
     {
       "name": "Universidad Católica de Santiago del Estero",
@@ -63,15 +79,7 @@
       "url": "https://www.ucse.edu.ar/",
       "startDate": "2023-01-04",
       "endDate": null,
-      "summary": "Docente de la asignatura \"Programación II\" (3.er año) de la carrera de Ingeniería en Informática (Plan 2022), abarcando programación orientada a objetos, diseño y desarrollo de software y buenas prácticas de codificación."
-    },
-    {
-      "name": "Universidad Católica de Santiago del Estero",
-      "position": "Profesor - Modelos y Simulación (Ingeniería en Informática)",
-      "url": "https://www.ucse.edu.ar/",
-      "startDate": "2017-09-01",
-      "endDate": null,
-      "summary": "Docente de la asignatura \"Modelos y Simulación\" (4.º año) de la carrera de Ingeniería en Informática (Plan 2022), centrada en modelización de sistemas, simulación computacional y análisis de resultados."
+      "summary": "Lecturer of \"Programming II\" (3rd year, Computer Engineering — Plan 2022) at UCSE-DASS. Teaching object-oriented programming, software design patterns, and modern web development practices with React, covering component-based architecture, state management, routing, and full-stack integration."
     },
     {
       "name": "Universidad Católica de Santiago del Estero",
@@ -79,7 +87,7 @@
       "url": "https://www.ucse.edu.ar/",
       "startDate": "2020-01-02",
       "endDate": null,
-      "summary": "Docente de la asignatura \"Informática\" (1.er año) de la carrera Técnico Universitario en Automatización y Robótica, introduciendo herramientas informáticas, programación básica y uso de software aplicado a la automatización."
+      "summary": "Lecturer of \"Informatics\" (1st year, University Technician in Automation & Robotics) at UCSE-DASS. Introducing foundational computer science concepts, basic programming with Python, and applied software tools for automation and robotics workflows."
     },
     {
       "name": "Universidad Católica de Santiago del Estero",
@@ -87,7 +95,15 @@
       "url": "https://www.ucse.edu.ar/",
       "startDate": "2020-01-02",
       "endDate": null,
-      "summary": "Docente de la asignatura \"Laboratorio I\" (2.º año) de la carrera Técnico Universitario en Automatización y Robótica, con foco en prácticas de laboratorio, instrumentación básica y aplicaciones informáticas a la robótica y la automatización."
+      "summary": "Lecturer of \"Laboratory I\" (2nd year, University Technician in Automation & Robotics) at UCSE-DASS. Hands-on lab sessions focused on basic instrumentation, applied computing for robotics, and practical automation projects."
+    },
+    {
+      "name": "Universidad Católica de Santiago del Estero",
+      "position": "Profesor - Modelos y Simulación (Ingeniería en Informática)",
+      "url": "https://www.ucse.edu.ar/",
+      "startDate": "2017-09-01",
+      "endDate": null,
+      "summary": "Head of Practical Works (JTP) for \"Models & Simulation\" (4th year, Computer Engineering — Plan 2022) at UCSE-DASS. Teaching computational modeling, discrete and continuous simulation techniques, Monte Carlo methods, queueing theory, and statistical analysis of simulation results using Python."
     },
     {
       "name": "Universidad Nacional de Tres de Febrero",
@@ -95,7 +111,7 @@
       "url": "https://untref.edu.ar/",
       "startDate": "2023-05-01",
       "endDate": "2025-12-31",
-      "summary": "Docente de Desarrollo Web Frontend, creando materiales y actividades prácticas en HTML, CSS, JavaScript y React, con foco en maquetado responsivo, componentes reutilizables y buenas prácticas de UI/UX."
+      "summary": "Lecturer in the \"Diploma in Full Stack Web Development\" program. Designed and delivered content across Frontend (HTML, CSS, JavaScript, React, Routing) and Backend (Node.js, Express, SQL, MySQL, MongoDB, REST APIs, JWT authentication) tracks. Created comprehensive didactic materials and evaluated student progress across multiple cohorts."
     },
     {
       "name": "Universidad Nacional de Tres de Febrero",
@@ -103,7 +119,7 @@
       "url": "https://untref.edu.ar/",
       "startDate": "2023-05-01",
       "endDate": "2025-12-31",
-      "summary": "Docente de Desarrollo Web Backend, dictando contenidos de Node.js, Express, MongoDB, SQL, MySQL y JWT, orientados a la construcción de APIs seguras, persistencia de datos y autenticación de usuarios."
+      "summary": "Lecturer in the \"Diploma in Full Stack Web Development\" program. Designed and delivered content across Frontend (HTML, CSS, JavaScript, React, Routing) and Backend (Node.js, Express, SQL, MySQL, MongoDB, REST APIs, JWT authentication) tracks. Created comprehensive didactic materials and evaluated student progress across multiple cohorts."
     },
     {
       "name": "FUNDAES Instituto de capacitación",
@@ -127,7 +143,7 @@
       "url": "https://ada-school.org/",
       "startDate": "2024-02-01",
       "endDate": "2025-12-31",
-      "summary": "Enseñanza de desarrollo full-stack con enfoque en Java, Spring Boot, H2, MongoDB y PostgreSQL en entorno de aprendizaje remoto, utilizando herramientas y tecnologías modernas para una educación integral en desarrollo full-stack."
+      "summary": "Lecturer in full-stack development program teaching Java, Spring Boot, H2, MongoDB, and PostgreSQL in a remote learning environment. Guided students through building complete full-stack applications with modern enterprise technologies across Latin American cohorts (Colombia-based program)."
     },
     {
       "name": "Ledesma",
@@ -143,7 +159,7 @@
       "url": "https://www.linkedin.com/company/next-u-open-education",
       "startDate": "2022-05-01",
       "endDate": "2024-05-01",
-      "summary": "Liderazgo en cursos de desarrollo web Full Stack enfocados en Java, Spring Boot y React, guiando a estudiantes en la construcción de aplicaciones full-stack con backend Spring Boot y frontend React."
+      "summary": "Lecturer in full-stack development courses focused on Java, Spring Boot, and React. Led students through building complete web applications with Spring Boot backends and React frontends, covering RESTful API design, database integration, and modern deployment practices."
     },
     {
       "name": "Freelance",
@@ -824,6 +840,26 @@
         "Golang"
       ],
       "category": "Aprendiendo Actualmente"
+    },
+    {
+      "name": "Data Structures",
+      "keywords": [
+        "Algorithms",
+        "Computer Science",
+        "Problem Solving",
+        "Academic Tutoring"
+      ],
+      "category": "Ciencias de la Computación"
+    },
+    {
+      "name": "Operating Systems",
+      "keywords": [
+        "Linux",
+        "Distributed Systems",
+        "Process Management",
+        "Memory Management"
+      ],
+      "category": "Ciencias de la Computación"
     }
   ]
 }
